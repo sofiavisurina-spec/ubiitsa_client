@@ -4,9 +4,9 @@
 
     <application
         android:allowBackup="true"
-        android:label="u/app_name"
+        android:label="Ubiitsa Client"
         android:supportsRtl="true"
-        android:theme="Ubiitsa client/Theme.AppCompat.Light.DarkActionBar"
+        android:theme="@android:style/Theme.Material.Light.DarkActionBar"
         tools:targetApi="34">
 
         <activity
